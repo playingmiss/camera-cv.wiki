@@ -1,1 +1,1 @@
-(C:\Users\fujiryu-gamer\Desktop\camera_digital\cv.py)
+C:\Users\fujiryu-gamer\Desktop\camera_digital\cv.py
